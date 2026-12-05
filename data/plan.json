@@ -1,0 +1,20 @@
+{
+  "poses": {
+    "mountain":   { "name": "Mountain Pose", "sanskrit": "Tadasana", "say": "Stand tall with feet together, legs straight, and arms relaxed by your sides." },
+    "raisedArms": { "name": "Raised Arms", "sanskrit": "Urdhva Hastasana", "say": "Reach both arms straight up overhead, keeping your legs straight." },
+    "prayer":     { "name": "Prayer Pose", "sanskrit": "Anjali Mudra", "say": "Stand straight and press your palms together at your chest." },
+    "warrior2":   { "name": "Warrior Two", "sanskrit": "Virabhadrasana II", "say": "Step your feet wide, bend one knee to ninety degrees, and stretch your arms out at shoulder height." },
+    "tree":       { "name": "Tree Pose", "sanskrit": "Vrksasana", "say": "Balance on one straight leg, place the other foot on your inner leg, and raise your hands together overhead." },
+    "goddess":    { "name": "Goddess Pose", "sanskrit": "Utkata Konasana", "say": "Step your feet wide, bend both knees outward, and bend your elbows with fingers pointing up." },
+    "star":       { "name": "Star Pose", "sanskrit": "Utthita Tadasana", "say": "Step your feet wide with straight legs, and lift your arms up and out in a V shape." }
+  },
+  "days": [
+    { "day": 1, "title": "Foundations", "hold": 5, "poses": ["mountain", "raisedArms", "prayer"] },
+    { "day": 2, "title": "Strength", "hold": 5, "poses": ["mountain", "warrior2", "star"] },
+    { "day": 3, "title": "Balance", "hold": 6, "poses": ["mountain", "tree", "raisedArms"] },
+    { "day": 4, "title": "Open Hips", "hold": 6, "poses": ["goddess", "star", "prayer"] },
+    { "day": 5, "title": "Flow", "hold": 7, "poses": ["raisedArms", "warrior2", "goddess", "tree"] },
+    { "day": 6, "title": "Endurance", "hold": 8, "poses": ["mountain", "star", "warrior2", "tree", "goddess"] },
+    { "day": 7, "title": "Full Practice", "hold": 8, "poses": ["mountain", "raisedArms", "prayer", "warrior2", "tree", "goddess", "star"] }
+  ]
+}

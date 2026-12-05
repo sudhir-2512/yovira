@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>YOVIRA | AI Yoga &amp; Wellness Coach</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=4">
+</head>
+
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+
+      <a class="brand" href="#">
+        <span class="brand-icon">✳</span>
+        <span>YOVIRA</span>
+      </a>
+
+      <p class="nav-label">MENU</p>
+
+      <nav class="navigation">
+        <a class="nav-link active" href="#home">⌂ <span>Dashboard</span></a>
+        <a class="nav-link" href="#programs">◉ <span>My practice</span></a>
+        <a class="nav-link" href="#session">◎ <span>AI coach</span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+
+        <div class="sidebar-note">
+          <span>✦</span>
+          <p>Your journey to a healthier, calmer you starts here.</p>
+        </div>
+
+        <p class="sidebar-footer">POWERED BY YOVIRA</p>
+
+      </div>
+
+    </aside>
+
+    <div class="main-area">
+
+      <header class="topbar">
+
+        <div>
+          <p class="eyebrow">YOUR PERSONAL WELLNESS SPACE</p>
+          <h1>Find your balance.</h1>
+          <p id="streak">Loading your week…</p>
+        </div>
+
+        <div class="topbar-badge">
+          <span class="online-dot"></span>
+          AI COACH READY
+        </div>
+
+      </header>
+
+      <main id="home">
+
+        <section class="welcome-card">
+
+          <div class="welcome-copy">
+            <p class="eyebrow light">A LITTLE TIME FOR YOURSELF</p>
+
+            <h2>Breathe in.<br>Move with purpose.</h2>
+
+            <p>
+              Build strength, improve flexibility and find your
+              inner calm — one pose at a time.
+            </p>
+
+            <a href="#programs" class="welcome-button">
+              Explore your practice <span>→</span>
+            </a>
+          </div>
+
+          <div class="welcome-art">
+            <div class="art-circle"></div>
+            <span class="art-sparkle sparkle-one">✦</span>
+            <span class="art-sparkle sparkle-two">✧</span>
+            <span class="art-yoga">🧘</span>
+            <span class="art-caption">YOUR DAILY MOMENT OF CALM</span>
+          </div>
+
+        </section>
+
+        <section class="stats-grid">
+
+          <article class="stat-card">
+            <span class="stat-icon">✦</span>
+            <p>YOUR PROGRAMME</p>
+            <h3>7 Days</h3>
+            <span>One step at a time</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon">◷</span>
+            <p>YOUR DAILY GOAL</p>
+            <h3>15 Min</h3>
+            <span>Make time for yourself</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-icon">♧</span>
+            <p>YOUR AI COACH</p>
+            <h3>Always here</h3>
+            <span>Guidance with every pose</span>
+          </article>
+
+        </section>
+
+        <section id="programs" class="practice-section">
+
+          <div class="section-heading">
+
+            <div>
+              <p class="eyebrow">YOUR PERSONAL PLAN</p>
+              <h2>Your 7-day practice</h2>
+              <p>Choose a day and continue your yoga journey.</p>
+            </div>
+
+            <span class="section-tag">BEGINNER FRIENDLY</span>
+
+          </div>
+
+          <div id="days" class="days"></div>
+
+          <button id="reset" class="ghost reset-button">
+            ↻ Reset my progress
+          </button>
+
+        </section>
+
+        <section class="coach-banner">
+
+          <div>
+            <p class="eyebrow light">MEET YOUR AI COACH</p>
+            <h2>Every pose. Better guidance.</h2>
+            <p>Get real-time posture feedback while you practise.</p>
+          </div>
+
+          <a href="#session" class="coach-arrow">→</a>
+
+        </section>
+
+      </main>
+
+      <main id="session" hidden>
+
+        <div class="stage">
+
+          <div class="session-heading">
+            <p class="eyebrow">LIVE PRACTICE</p>
+            <h2>Your AI yoga session</h2>
+          </div>
+
+          <div class="frame" id="frame" data-state="idle">
+
+            <video id="video" playsinline muted></video>
+
+            <canvas id="overlay"></canvas>
+
+            <div class="light" id="light" role="status" aria-live="polite"></div>
+
+            <div class="loading" id="loading">
+              Starting camera and pose model…
+            </div>
+
+          </div>
+
+          <p id="message" class="message">
+            Stand back so your whole body is in view.
+          </p>
+
+        </div>
+
+        <aside class="panel">
+
+          <p id="progressText" class="small"></p>
+
+          <h2 id="poseName"></h2>
+
+          <p id="sanskrit" class="small"></p>
+
+          <svg id="template" viewBox="-4 0 108 150" aria-label="Target pose"></svg>
+
+          <p id="say" class="say"></p>
+
+          <div class="bar">
+            <div id="bar"></div>
+          </div>
+
+          <div class="row">
+            <button id="mute" class="ghost">Voice: on</button>
+            <button id="skip" class="ghost">Skip pose</button>
+            <button id="stop" class="ghost">End session</button>
+          </div>
+
+        </aside>
+
+      </main>
+
+      <footer class="page-footer">
+        TAKE A BREATH. YOU'RE DOING GREAT. ✦
+      </footer>
+
+    </div>
+
+  </div>
+
+  <div id="done" class="done" hidden>
+
+    <div>
+      <h2 id="doneTitle"></h2>
+      <p id="doneText"></p>
+      <button id="doneBtn">Back to my week</button>
+    </div>
+
+  </div>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

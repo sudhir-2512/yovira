@@ -1,0 +1,8 @@
+{
+  "name": "yoga-ai-coach",
+  "version": "1.0.0",
+  "description": "AI yoga coach: webcam pose check, green/red light, voice guidance, 7-day plan",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
